@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-19T13:34:47",
- "bulletin_date": "2026-12-19",
+ "generated": "2026-12-21T17:11:33",
+ "bulletin_date": "2026-12-21",
  "lots": [
   {
    "boe_id": "SUB-JA-2026-264436",
@@ -298,7 +298,5 @@
  ],
  "insolvencies_real_estate": [],
  "insolvencies_total": 0,
- "errors": [
-  "insolvency 2026-12-19: timed out"
- ]
+ "errors": []
 }
