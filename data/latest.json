@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T15:10:05",
- "bulletin_date": "2026-12-25",
+ "generated": "2026-12-26T14:27:22",
+ "bulletin_date": "2026-12-26",
  "lots": [
   {
    "boe_id": "SUB-JA-2026-264436",
@@ -297,7 +297,8 @@
  "insolvencies_real_estate": [],
  "insolvencies_total": 0,
  "errors": [
-  "catastro SUB-JA-2026-265483: Server disconnected without sending a response.",
-  "catastro SUB-JA-2026-264104: Server disconnected without sending a response."
+  "catastro SUB-JA-2026-265483: Client error '403 Forbidden' for url 'https://ovc.catastro.meh.es/OVCServWeb/OVCWcfCallejero/COVCCallejero.svc/json/Consulta_DNPRC?RefCat=8316415YJ2081E0029HB'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "catastro SUB-JA-2026-264104: Client error '403 Forbidden' for url 'https://ovc.catastro.meh.es/OVCServWeb/OVCWcfCallejero/COVCCallejero.svc/json/Consulta_DNPRC?RefCat=5063305VG4156C0006IF'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+  "insolvency 2026-12-26: timed out"
  ]
 }
