@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28T18:09:24",
- "bulletin_date": "2026-12-28",
+ "generated": "2026-12-29T15:56:57",
+ "bulletin_date": "2026-12-29",
  "lots": [
   {
    "boe_id": "SUB-JA-2026-264436",
@@ -118,8 +118,6 @@
    "end_date": "2026-10-15",
    "source": "subastable",
    "source_url": "https://subastable.com/subasta/10439-vivienda-en-granada/",
-   "year_built": 1970,
-   "use": "Residencial",
    "area": "",
    "market_value": 199149,
    "market_basis": "asking 2685 €/m² (idealista, 2026-08)",
@@ -296,20 +294,10 @@
    ]
   }
  ],
- "insolvencies_real_estate": [
-  {
-   "id": "BORME-C-2026-7078",
-   "pub_date": "2026-12-28",
-   "company": "BÉTICA DE CONTRATACIÓN Y CONSTRUCCIÓN, S.A",
-   "act": "liquidación",
-   "court_or_prov": "002",
-   "is_real_estate": 1,
-   "title": "BÉTICA DE CONTRATACIÓN Y CONSTRUCCIÓN, S.A. (EN LIQUIDACIÓN)",
-   "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-C-2026-7078"
-  }
- ],
- "insolvencies_total": 1,
+ "insolvencies_real_estate": [],
+ "insolvencies_total": 2,
  "errors": [
-  "catastro SUB-JA-2026-265483: Server disconnected without sending a response."
+  "catastro SUB-JA-2026-265483: Server disconnected without sending a response.",
+  "catastro SUB-JA-2026-264104: Server disconnected without sending a response."
  ]
 }
