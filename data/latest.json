@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T15:32:51",
- "bulletin_date": "2026-12-30",
+ "generated": "2026-12-31T15:43:40",
+ "bulletin_date": "2026-12-31",
  "lots": [
   {
    "boe_id": "SUB-JA-2026-264436",
@@ -118,6 +118,8 @@
    "end_date": "2026-10-15",
    "source": "subastable",
    "source_url": "https://subastable.com/subasta/10439-vivienda-en-granada/",
+   "year_built": 1970,
+   "use": "Residencial",
    "area": "",
    "market_value": 199149,
    "market_basis": "asking 2685 €/m² (idealista, 2026-08)",
@@ -297,7 +299,6 @@
  "insolvencies_real_estate": [],
  "insolvencies_total": 0,
  "errors": [
-  "catastro SUB-JA-2026-265483: Server disconnected without sending a response.",
-  "catastro SUB-JA-2026-264104: Server disconnected without sending a response."
+  "catastro SUB-JA-2026-265483: Server disconnected without sending a response."
  ]
 }
