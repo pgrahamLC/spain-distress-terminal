@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T16:02:35",
- "bulletin_date": "2027-01-01",
+ "generated": "2027-01-02T14:47:50",
+ "bulletin_date": "2027-01-02",
  "lots": [
   {
    "boe_id": "SUB-JA-2026-264436",
@@ -298,7 +298,5 @@
  ],
  "insolvencies_real_estate": [],
  "insolvencies_total": 0,
- "errors": [
-  "catastro SUB-JA-2026-265483: Server disconnected without sending a response."
- ]
+ "errors": []
 }
